@@ -1,4 +1,9 @@
-class cat {
+class Cat {
+    
+    name;
+    age;
+    color;
+    
     constructor(name, age, color){
         this.name = name;
         this.age = age;
@@ -6,8 +11,8 @@ class cat {
     }
 }
 
-let Garfield = new cat("Garfield", 10, "orange");
-let Felix = new cat("Felix" , 5, "noir et blanc");
+let garfield = new Cat("Garfield", 10, "orange");
+let felix = new Cat("Felix" , 5, "noir et blanc");
 
-console.log(Garfield);
-console.log(Felix);
+console.log(garfield);
+console.log(felix);
